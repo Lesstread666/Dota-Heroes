@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Imperial+Script&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nosifer&family=Special+Elite&family=Trade+Winds&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --color-page-background: #b45309;
+  --color-page-title: #5a2802;
+  --color-page-description:#4d2507;
+
+  --font-title: "Trade Winds", system-ui;
+  --font-button: "Special Elite", system-ui;
+  --font-description: "Montserrat", sans-serif;
+} 
+
+.button {
+  @apply px-4 py-2 text-transparent text-[24px] font-button font-semibold bg-linear-to-b from-orange-300 via-orange-500 to-orange-800 bg-clip-text
+}
+
+.page {
+  @apply min-h-screen flex flex-col
+}
+
+.mainBody {
+  @apply bg-page-background flex flex-col justify-center items-center flex-1 p-4
+}
+
+.subtitle{
+@apply mt-10 mb-6 text-center text-4xl font-title font-bold text-page-title
+}
+
+.description {
+@apply max-w-6xl mx-auto p-6 text-center text-page-description text-lg text-[24px] leading-12 font-description font-semibold
+}
+
